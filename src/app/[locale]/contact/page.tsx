@@ -140,18 +140,18 @@ export default async function ContactPage() {
         </div>
 
         {/* Direct Inquiries Section */}
-        <div className="rounded-[2.5rem] bg-primary p-8 sm:p-14 text-white">
-          <div className="max-w-2xl">
+        <div className="rounded-[2.5rem] bg-primary p-8 sm:p-14 text-white text-center sm:text-left">
+          <div className="max-w-2xl mx-auto sm:mx-0">
             <span className="text-accent font-display text-xs font-bold uppercase tracking-wider">
               {t("contactPage.bizEyebrow")}
             </span>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold mt-2">
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold !text-white mt-2">
               {t("contactPage.bizTitle")}
             </h2>
             <p className="mt-3 text-white/80 text-sm sm:text-base leading-relaxed">
               {t("contactPage.bizBody")}
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-wrap items-center justify-center sm:justify-start gap-4">
               <a
                 href={site.phones[0].href}
                 className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-accent/90"

@@ -123,14 +123,14 @@ export default async function PartnerPage() {
             <span className="text-accent font-display text-sm font-bold uppercase tracking-wider">
               {t("partnerPage.ctaEyebrow")}
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold mt-2">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold !text-white mt-2">
               {t("partnerPage.ctaTitle")}
             </h2>
             <p className="mt-2 text-white/80 max-w-lg text-sm sm:text-base">
               {t("partnerPage.ctaBody")}
             </p>
           </div>
-          <div className="flex flex-wrap gap-4 shrink-0">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-4 shrink-0">
             <a
               href={site.phones[0].href}
               className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-accent/90 shadow-md"

@@ -133,7 +133,7 @@ export default async function OurStoryPage() {
               {t("storyPage.ctaBody")}
             </p>
           </div>
-          <div className="flex flex-wrap gap-4 shrink-0">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-4 shrink-0">
             <TransitionLink
               href="/collection"
               className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-accent/90 shadow-md"
