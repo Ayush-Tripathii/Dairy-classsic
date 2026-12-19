@@ -60,7 +60,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
       ref={root}
       data-scrolled="false"
       data-menu={menuOpen}
-      className="group/header fixed inset-x-0 top-0 z-[90] h-[var(--header-h)] transition-[background-color,box-shadow,backdrop-filter] duration-500 ease-soft data-[scrolled=true]:bg-white/85 data-[scrolled=true]:shadow-[0_1px_0_var(--color-line)] data-[scrolled=true]:backdrop-blur-xl data-[menu=true]:!bg-transparent data-[menu=true]:!shadow-none data-[menu=true]:!backdrop-blur-none"
+      className="group/header fixed inset-x-0 top-0 z-[90] h-[var(--header-h)] bg-transparent transition-[background-color,box-shadow,backdrop-filter] duration-500 ease-soft data-[scrolled=true]:bg-white/85 data-[scrolled=true]:shadow-[0_1px_0_var(--color-line)] data-[scrolled=true]:backdrop-blur-xl data-[menu=true]:!bg-transparent data-[menu=true]:!shadow-none data-[menu=true]:!backdrop-blur-none"
     >
       <div className="container-x flex h-full items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr]">
         <nav aria-label={t("a11y.mainNav")} className="hidden items-center gap-8 md:flex">
