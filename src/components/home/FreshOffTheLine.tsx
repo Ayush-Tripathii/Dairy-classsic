@@ -10,7 +10,10 @@ import { SplitReveal } from "@/components/motion/SplitReveal";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { Arrow } from "@/components/ui/TextRollButton";
 
-const fresh = products.filter((p) => p.isNew);
+const freshOrder = ["vega", "bricket", "choco-boom", "super-twist"] as const;
+const fresh = freshOrder
+  .map((slug) => products.find((p) => p.slug === slug))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p));
 const freshTints = ["#FBF0DC", "#F8E9CE", "#FCF3E3", "#FAEEE0", "#F7E6CA"];
 
 /** §7 — pinned vertical-to-horizontal scroll carousel with progress bar on both mobile and desktop. */
