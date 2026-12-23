@@ -10,7 +10,15 @@ import { SplitReveal } from "@/components/motion/SplitReveal";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { Arrow } from "@/components/ui/TextRollButton";
 
-const freshOrder = ["vega", "bricket", "choco-boom", "super-twist"] as const;
+const freshOrder = [
+  "vega",
+  "bricket",
+  "choco-boom",
+  "super-twist",
+  "delizia",
+  "creamica-cheesecake",
+  "olino",
+] as const;
 const fresh = freshOrder
   .map((slug) => products.find((p) => p.slug === slug))
   .filter((p): p is NonNullable<typeof p> => Boolean(p));

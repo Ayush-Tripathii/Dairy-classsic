@@ -64,7 +64,7 @@ export const products: Product[] = [
     description: "Half vanilla and half chocolate ice cream bar coated in milk chocolate." },
   { slug: "koffee-mokko", name: "Koffee Mokko", category: "sticks", image: p("koffee-mokko"), moods: ["coffee", "chocolatey"],
     description: "Smooth coffee and chocolate ice cream bar." },
-  { slug: "delizia", name: "Delizia", category: "sticks", image: p("delizia"), moods: ["fruity", "chocolatey"],
+  { slug: "delizia", name: "Delizia", category: "sticks", image: p("delizia"), isNew: true, moods: ["fruity", "chocolatey"],
     description: "Three-layer ice cream bar with chocolate coating and sweet mixed berries inside." },
   { slug: "royal-fun", name: "Royal Fun", category: "sticks", image: p("royal-fun"), moods: ["fruity", "chocolatey"],
     description: "Three-layer ice cream bar with chocolate coating and tangy orange inside." },
@@ -75,7 +75,7 @@ export const products: Product[] = [
   { slug: "tapo", name: "Tapo", category: "sticks", image: p("tapo"), moods: ["fruity"] },
 
   // ---------- Cups (7) ----------
-  { slug: "creamica-cheesecake", name: "Creamica Cheesecake", category: "cups", image: p("creamica-cheesecake"), moods: ["fruity", "creamy"],
+  { slug: "creamica-cheesecake", name: "Creamica Cheesecake", category: "cups", image: p("creamica-cheesecake"), isNew: true, moods: ["fruity", "creamy"],
     description: "Creamy blueberry cheesecake ice cream with blueberry sauce in a cup." },
   { slug: "creamica-vanilla", name: "Creamica Vanilla", category: "cups", image: p("creamica-vanilla"), moods: ["vanilla", "nutty", "creamy"],
     description: "Vanilla ice cream in a cup topped with chocolate and roasted peanuts." },
@@ -97,7 +97,7 @@ export const products: Product[] = [
     description: "Vanilla and chocolate ice cream between two biscuits, dipped in chocolate and peanuts." },
   { slug: "bricket", name: "Bricket", category: "biscuit", image: p("bricket"), isNew: true, moods: ["vanilla", "chocolatey"],
     description: "Vanilla and chocolate ice cream between two crispy biscuits." },
-  { slug: "olino", name: "Olino", category: "biscuit", image: p("olino"), moods: ["creamy", "chocolatey"],
+  { slug: "olino", name: "Olino", category: "biscuit", image: p("olino"), isNew: true, moods: ["creamy", "chocolatey"],
     description: "Biscuit-flavoured ice cream sandwich coated in milk chocolate." },
 
   // ---------- Tubs (12) ----------
