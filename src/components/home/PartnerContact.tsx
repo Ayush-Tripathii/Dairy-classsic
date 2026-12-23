@@ -19,7 +19,7 @@ export function PartnerContact() {
   const ctaLines = t.raw("ctaLines") as string[];
 
   return (
-    <section ref={root} aria-labelledby="partner-title" className="bg-surface">
+    <section ref={root} aria-labelledby="partner-title" className="section-chocolate border-t border-line">
       <div className="container-x grid grid-cols-[minmax(0,1fr)] items-center gap-16 py-24 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:py-36">
         {/* Pitch */}
         <div>
@@ -81,7 +81,7 @@ export function PartnerContact() {
       </div>
 
       {/* Closing CTA */}
-      <div className="bg-bg py-24 text-center md:py-36">
+      <div className="border-t border-line bg-[#2B110A] py-24 text-center md:py-36">
         <div className="container-x flex flex-col items-center">
           <OutlineFillHeading className="font-display text-[clamp(1.85rem,4.2vw,3.5rem)] leading-[1.02] font-extrabold tracking-[-0.03em] text-primary uppercase" strokeWidth="1.5px">
             {ctaLines.map((l, i) => (

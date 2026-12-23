@@ -72,7 +72,7 @@ export function ThirtyYears() {
   );
 
   return (
-    <section ref={root} aria-labelledby="thirty-title" className="relative bg-surface py-20 md:py-28 overflow-hidden">
+    <section ref={root} aria-labelledby="thirty-title" className="section-chocolate relative border-y border-line py-20 md:py-28 overflow-hidden">
       <div className="container-x grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         {/* 1st Part: Hero Video */}
         <div className="relative overflow-hidden rounded-[var(--radius-lg)] border border-line/60 bg-black/5 shadow-[var(--shadow-lg)] aspect-[4/3] md:aspect-[16/11] lg:aspect-[4/3.5]">
@@ -127,7 +127,7 @@ export function ThirtyYears() {
             <div
               data-stamp
               aria-hidden
-              className="grid aspect-square w-[clamp(3.8rem,5.5vw,5rem)] place-items-center rounded-full bg-accent text-center text-[#220C07] shadow-[var(--shadow-lg)] shrink-0"
+              className="grid aspect-square w-[clamp(3.8rem,5.5vw,5rem)] place-items-center rounded-full bg-accent text-center text-[#2B0F08] shadow-[var(--shadow-lg)] shrink-0"
               style={{ visibility: "hidden" }}
             >
               <span className="font-display leading-none font-extrabold">

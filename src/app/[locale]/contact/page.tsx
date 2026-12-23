@@ -140,27 +140,27 @@ export default async function ContactPage() {
         </div>
 
         {/* Direct Inquiries Section */}
-        <div className="rounded-[2.5rem] border border-line bg-surface-2 p-8 sm:p-14 text-ink text-center sm:text-left">
+        <div className="rounded-[2.5rem] bg-primary p-8 sm:p-14 text-[var(--color-on-primary)] text-center sm:text-left shadow-[var(--shadow-lg)]">
           <div className="max-w-2xl mx-auto sm:mx-0">
             <span className="text-accent font-display text-xs font-bold uppercase tracking-wider">
               {t("contactPage.bizEyebrow")}
             </span>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-primary mt-2">
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold !text-[#FFF9F0] mt-2">
               {t("contactPage.bizTitle")}
             </h2>
-            <p className="mt-3 text-muted text-sm sm:text-base leading-relaxed">
+            <p className="mt-3 text-[#FFF9F0]/80 text-sm sm:text-base leading-relaxed">
               {t("contactPage.bizBody")}
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center sm:justify-start gap-4">
               <a
                 href={site.phones[0].href}
-                className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-[#220C07] transition hover:bg-accent/90"
+                className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-[#2B0F08] transition hover:bg-accent-hover"
               >
                 {t("common.call", { phone: site.phones[0].label })}
               </a>
               <TransitionLink
                 href="/partner"
-                className="rounded-full border border-white/30 px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-surface-2 hover:text-primary"
+                className="rounded-full border border-[#FFF9F0]/35 px-8 py-3.5 font-display text-sm font-bold text-[#FFF9F0] transition hover:bg-[#FFF9F0] hover:text-primary"
               >
                 {t("contactPage.portal")}
               </TransitionLink>

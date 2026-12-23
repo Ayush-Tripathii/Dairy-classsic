@@ -1,57 +1,56 @@
 /*
- * Dairy Classic design tokens — Dark Chocolate & Golden Theme (from Logo).
+ * Dairy Classic design tokens — Dark Chocolate Primary + Warm Honey-Gold Secondary.
  *
- *   #220C07  deep dark chocolate  — primary page background
- *   #2B110A  dark chocolate       — alternate sections, marquee, footer
- *   #37160E  roasted cocoa        — elevated cards, pills, containers
- *   #F0C46E  luminous gold        — headings, primary accents, CTAs
- *   #DF9E38  metallic logo gold   — badges, highlights, active borders
- *   #F5CE82  champagne gold       — hover highlights
- *   #F7E8CF  warm ivory gold      — readable body copy
- *   #C9A984  soft gold taupe      — muted metadata & captions
+ *   #3A160E  dark chocolate       — primary (~65%) sections & headings
+ *   #F0C46E  luminous gold        — text & highlights on dark chocolate
+ *   #F3DCB6  warm honey-gold      — secondary (~35%) sections
+ *   #EAD0A3  salted caramel gold  — alternate light surface
+ *   #FBF0DC  golden vanilla card  — elevated cards on honey-gold
+ *   #C7892B  logo metallic gold   — accents, badges, highlights
+ *   #8E560E  burnished gold       — AA-contrast gold ink on light surfaces
  */
 :root {
-  /* Surfaces — rich dark chocolate */
-  --color-bg: #220c07;
-  --color-white: #fff6e6;
-  --color-surface: #2b110a;
-  --color-surface-2: #37160e;
-  --color-line: rgb(240 196 110 / 0.22);
+  /* Secondary surfaces — Warm Honey-Gold & Salted Caramel */
+  --color-bg: #f3dcb6;
+  --color-white: #fbf0dc;
+  --color-surface: #ead0a3;
+  --color-surface-2: #fbf0dc;
+  --color-line: rgb(58 22 14 / 0.18);
 
-  /* Brand — logo golden shades */
-  --color-primary: #f0c46e;
-  --color-primary-deep: #d49c3d;
-  --color-secondary: #37160e;
-  --color-accent: #df9e38;
-  --color-accent-hover: #f5ce82;
-  --color-accent-ink: #e8b85d;
+  /* Brand — logo dark chocolate & metallic gold */
+  --color-primary: #3a160e;
+  --color-primary-deep: #260d07;
+  --color-secondary: #ead0a3;
+  --color-accent: #c7892b;
+  --color-accent-hover: #dda142;
+  --color-accent-ink: #824d0a;
 
   /* Type */
-  --color-text: #f7e8cf;
-  --color-text-muted: #c9a984;
-  --color-on-primary: #220c07;
+  --color-text: #32120b;
+  --color-text-muted: #643927;
+  --color-on-primary: #fff8ee;
 
-  /* Category tints (rich chocolate-cocoa card surfaces) */
-  --tint-cones: #33140c;
-  --tint-sticks: #39170e;
-  --tint-cups: #2f120b;
-  --tint-biscuit: #36150d;
-  --tint-tubs: #3c1910;
-  --tint-cassatta: #34150d;
+  /* Category tints (luminous golden-cream cards on honey-gold) */
+  --tint-cones: #fbf0dc;
+  --tint-sticks: #f8e9ce;
+  --tint-cups: #f6e4c6;
+  --tint-biscuit: #faeed6;
+  --tint-tubs: #fcf3e3;
+  --tint-cassatta: #f7e6ca;
 
-  /* Washes for the flavour wheel */
-  --mood-chocolatey: #3d1c13;
-  --mood-fruity: #471a1a;
-  --mood-nutty: #422414;
-  --mood-coffee: #381b12;
-  --mood-creamy: #402014;
-  --mood-vanilla: #442a14;
+  /* Pastel washes for the flavour wheel */
+  --mood-chocolatey: #ead2ca;
+  --mood-fruity: #f7dbd5;
+  --mood-nutty: #f3e0c6;
+  --mood-coffee: #e6d5c8;
+  --mood-creamy: #faecd9;
+  --mood-vanilla: #fbf0cf;
 
-  /* Shadows: deep espresso depth */
-  --shadow-sm: 0 2px 10px -2px rgb(10 3 1 / 0.45);
-  --shadow-md: 0 14px 34px -12px rgb(10 3 1 / 0.65);
-  --shadow-lg: 0 30px 60px -20px rgb(10 3 1 / 0.75);
-  --shadow-product: 0 40px 50px -26px rgb(10 3 1 / 0.8);
+  /* Shadows: warm chocolate depth */
+  --shadow-sm: 0 2px 10px -2px rgb(74 28 18 / 0.1);
+  --shadow-md: 0 14px 34px -14px rgb(74 28 18 / 0.22);
+  --shadow-lg: 0 30px 60px -24px rgb(74 28 18 / 0.28);
+  --shadow-product: 0 40px 50px -30px rgb(74 28 18 / 0.36);
 
   /* Radius */
   --radius-sm: 12px;

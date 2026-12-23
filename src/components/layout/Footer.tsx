@@ -12,7 +12,7 @@ export async function Footer() {
   const t = await getTranslations();
 
   return (
-    <footer id="site-footer" className="relative overflow-clip bg-surface pt-20 pb-12 md:pb-16 text-primary">
+    <footer id="site-footer" className="section-chocolate relative overflow-clip border-t border-line pt-20 pb-12 md:pb-16 text-primary">
       <div className="container-x">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.3fr_1fr]">
           <div className="sm:col-span-2 lg:col-span-1">

@@ -61,7 +61,7 @@ export function Blog() {
             {POSTS.map((post) => (
               <article
                 key={post.slug}
-                className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-line/60 bg-surface-2 shadow-xs transition-[transform,box-shadow] duration-500 ease-soft hover:-translate-y-1.5 hover:shadow-[var(--shadow-md)] max-sm:w-[82vw] max-sm:shrink-0 max-sm:snap-start"
+                className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-line/60 bg-white shadow-xs transition-[transform,box-shadow] duration-500 ease-soft hover:-translate-y-1.5 hover:shadow-[var(--shadow-md)] max-sm:w-[82vw] max-sm:shrink-0 max-sm:snap-start"
               >
                 <TransitionLink href={`/blog#${post.slug}`} className="flex h-full flex-col">
                   {/* Article Image Container */}

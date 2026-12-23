@@ -26,8 +26,8 @@ export default function HomePage() {
     <>
       <Hero />
       <ProductMarquee />
-      <Collection />
       <FreshOffTheLine />
+      <Collection />
       <Blog />
       <ThirtyYears />
       <PartnerContact />

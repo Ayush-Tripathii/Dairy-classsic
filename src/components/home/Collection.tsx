@@ -11,6 +11,8 @@ import { TransitionLink } from "@/components/ui/TransitionLink";
 import { Arrow } from "@/components/ui/TextRollButton";
 
 /** §6 — six pastel category cards: clip-path reveal, packshot parallax, lift-and-tilt hover. */
+const chocoTints = ["#4D2016", "#542419", "#461C13", "#502217", "#58271B", "#4A1E15"];
+
 export function Collection() {
   const t = useTranslations();
   const root = useRef<HTMLElement>(null);
@@ -43,7 +45,7 @@ export function Collection() {
   );
 
   return (
-    <section ref={root} aria-labelledby="collection-title" className="bg-bg py-24 md:py-36">
+    <section ref={root} aria-labelledby="collection-title" className="section-chocolate border-y border-line py-24 md:py-36">
       <div className="container-x">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
@@ -67,7 +69,7 @@ export function Collection() {
               <TransitionLink
                 href={`/collection/${c.slug}`}
                 className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-line/60 p-6 transition-[transform,box-shadow] duration-500 ease-soft hover:-translate-y-1.5 hover:shadow-[var(--shadow-lg)] focus-visible:-translate-y-1.5 md:p-8"
-                style={{ background: c.tint }}
+                style={{ background: chocoTints[i % chocoTints.length] }}
               >
                 {/* Tint deepens on hover */}
                 <span aria-hidden className="absolute inset-0 bg-primary opacity-0 transition-opacity duration-500 ease-soft group-hover:opacity-[0.05]" />

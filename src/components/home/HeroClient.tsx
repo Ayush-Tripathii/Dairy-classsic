@@ -21,7 +21,7 @@ export function HeroClient() {
       aria-label="Dairy Classic showcase"
       className="relative w-full bg-bg pt-[var(--header-h)]"
     >
-      <div className="relative w-full overflow-hidden bg-[#220C07]">
+      <div className="relative w-full overflow-hidden bg-[#2B110A]">
         <video
           ref={videoRef}
           src="/videos/hero-showcase-v4.mp4"

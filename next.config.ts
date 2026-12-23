@@ -20,8 +20,8 @@ const legacy: [string, string][] = [
 
 const nextConfig: NextConfig = {
   output: isExport ? "export" : undefined,
-  basePath: isExport ? "/dairy-clasic" : undefined,
-  assetPrefix: isExport ? "/dairy-clasic" : undefined,
+  basePath: isExport ? "/Dairy-classsic" : undefined,
+  assetPrefix: isExport ? "/Dairy-classsic" : undefined,
   trailingSlash: true,
   // Let phones/laptops on the local network use the dev server (HMR + dev assets).
   allowedDevOrigins: ["192.168.1.181"],

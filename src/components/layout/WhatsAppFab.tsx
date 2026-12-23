@@ -52,7 +52,7 @@ export function WhatsAppFab() {
         id="wa-panel"
         data-wa-panel
         style={{ visibility: "hidden" }}
-        className={`w-64 origin-bottom-right rounded-[var(--radius-md)] border border-line bg-surface-2 p-3 shadow-[var(--shadow-lg)] ${open ? "pointer-events-auto" : "pointer-events-none"}`}
+        className={`w-64 origin-bottom-right rounded-[var(--radius-md)] border border-line bg-white p-3 shadow-[var(--shadow-lg)] ${open ? "pointer-events-auto" : "pointer-events-none"}`}
       >
         <p className="px-2 pt-1 pb-2 font-display text-sm font-semibold text-primary">{t("whatsapp.title")}</p>
         <ul className="flex flex-col gap-1.5">

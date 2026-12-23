@@ -115,7 +115,7 @@ export function MenuOverlay({ open, onClose }: Props) {
       tabIndex={-1}
       // Lenis is stopped while the menu is open and would swallow wheel/touch; let the menu scroll natively.
       data-lenis-prevent
-      className="fixed inset-0 z-[85] overflow-y-auto overscroll-contain bg-bg outline-none"
+      className="section-chocolate fixed inset-0 z-[85] overflow-y-auto overscroll-contain outline-none"
       style={{ display: "none", visibility: "hidden" }}
     >
       <div className="container-x grid min-h-full grid-rows-[1fr_auto] gap-10 pt-[calc(var(--header-h)+2rem)] pb-8 md:grid-cols-[1.1fr_1fr] md:gap-x-16">
@@ -150,7 +150,7 @@ export function MenuOverlay({ open, onClose }: Props) {
 
         {/* Preview */}
         <div data-menu-preview aria-hidden className="relative hidden aspect-square self-center md:block">
-          <div className="absolute inset-[8%] rounded-full transition-colors duration-700" style={{ background: categories[active].tint }} />
+          <div className="absolute inset-[8%] rounded-full border border-line bg-surface-2 transition-colors duration-700" />
           {categories.map((c, i) => (
             <Image
               key={c.slug}

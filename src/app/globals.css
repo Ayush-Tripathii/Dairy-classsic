@@ -115,6 +115,24 @@ img {
   font-feature-settings: "tnum" 1;
 }
 
+/* Signature Dark Chocolate & Gold showcase section */
+.section-chocolate {
+  --color-bg: #3a160e;
+  --color-surface: #4a1c12;
+  --color-surface-2: #5a2417;
+  --color-line: rgb(240 196 110 / 0.25);
+  --color-primary: #f0c46e;
+  --color-primary-deep: #d49c3d;
+  --color-accent: #df9e38;
+  --color-accent-hover: #f5ce82;
+  --color-accent-ink: #f0c46e;
+  --color-text: #fff6e6;
+  --color-text-muted: #dec4a6;
+  --color-on-primary: #2b0f08;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
 /* Display headline — clamp(3.5rem, 9vw, 9rem), 0.9 leading, uppercase */
 .display {
   font-family: var(--font-display);
@@ -265,8 +283,8 @@ img {
 .btn {
   --btn-bg: var(--color-primary);
   --btn-fg: var(--color-on-primary);
-  --btn-fill: var(--color-accent-hover);
-  --btn-fill-fg: var(--color-on-primary);
+  --btn-fill: var(--color-accent);
+  --btn-fill-fg: #2b0f08;
   position: relative;
   isolation: isolate;
   display: inline-flex;

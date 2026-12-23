@@ -11,7 +11,7 @@ import { TransitionLink } from "@/components/ui/TransitionLink";
 import { Arrow } from "@/components/ui/TextRollButton";
 
 const fresh = products.filter((p) => p.isNew);
-const tints = ["var(--tint-sticks)", "var(--tint-cones)", "var(--tint-cassatta)", "var(--tint-biscuit)", "var(--tint-cups)"];
+const freshTints = ["#FBF0DC", "#F8E9CE", "#FCF3E3", "#FAEEE0", "#F7E6CA"];
 
 /** §7 — pinned vertical-to-horizontal scroll carousel with progress bar on both mobile and desktop. */
 export function FreshOffTheLine() {
@@ -118,7 +118,7 @@ export function FreshOffTheLine() {
                 type="button"
                 onClick={scrollPrev}
                 aria-label="Previous ice cream"
-                className="touch-manipulation cursor-pointer grid size-10 place-items-center rounded-full border border-line bg-surface-2 text-primary shadow-xs hover:bg-surface active:scale-95 transition"
+                className="touch-manipulation cursor-pointer grid size-10 place-items-center rounded-full border border-line bg-white text-primary shadow-xs hover:bg-surface-2 active:scale-95 transition"
               >
                 <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M7.5 9L4.5 6L7.5 3" />
@@ -128,7 +128,7 @@ export function FreshOffTheLine() {
                 type="button"
                 onClick={scrollNext}
                 aria-label="Next ice cream"
-                className="touch-manipulation cursor-pointer grid size-10 place-items-center rounded-full border border-line bg-surface-2 text-primary shadow-xs hover:bg-surface active:scale-95 transition"
+                className="touch-manipulation cursor-pointer grid size-10 place-items-center rounded-full border border-line bg-white text-primary shadow-xs hover:bg-surface-2 active:scale-95 transition"
               >
                 <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M4.5 3L7.5 6L4.5 9" />
@@ -147,13 +147,13 @@ export function FreshOffTheLine() {
               key={p.slug}
               data-card
               className="relative flex w-[82vw] max-w-[340px] shrink-0 flex-col overflow-hidden rounded-[var(--radius-lg)] border border-line/60 p-5 sm:p-6 md:w-[min(28vw,400px)] md:p-7"
-              style={{ background: tints[i % tints.length] }}
+              style={{ background: freshTints[i % freshTints.length] }}
             >
               <div className="flex items-center justify-between">
                 <span className="tabular font-display text-sm font-semibold text-muted">
                   {pad2(i + 1)} / {pad2(fresh.length)}
                 </span>
-                <span data-badge className="rounded-full bg-accent px-3 py-1 font-display text-xs font-bold tracking-wider text-[#220C07] uppercase">
+                <span data-badge className="rounded-full bg-accent-ink px-3 py-1 font-display text-xs font-bold tracking-wider text-white uppercase">
                   {t("new")}
                 </span>
               </div>

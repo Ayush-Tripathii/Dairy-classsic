@@ -26,7 +26,7 @@ if (fs.existsSync(outDir)) {
     (function() {
       var href = window.location.href;
       if (href.indexOf('&alias') !== -1 || href.indexOf('%26alias') !== -1) {
-        window.location.replace('/dairy-clasic/en/');
+        window.location.replace('/Dairy-classsic/en/');
       }
     })();
   </script>
@@ -38,7 +38,7 @@ if (fs.existsSync(outDir)) {
   }
   fs.writeFileSync(path.join(outDir, "404.html"), notFoundContent);
 
-  // 4. Prefix all public assets (/images/, /videos/) with /dairy-clasic in exported files
+  // 4. Prefix all public assets (/images/, /videos/) with /Dairy-classsic in exported files
   function patchAssetPaths(dir) {
     const entries = fs.readdirSync(dir, { withFileTypes: true });
     for (const entry of entries) {
@@ -48,8 +48,8 @@ if (fs.existsSync(outDir)) {
       } else if (/\.(html|js|json|txt|css)$/.test(entry.name)) {
         let content = fs.readFileSync(fullPath, "utf-8");
         const updated = content
-          .replace(/(?<!\/dairy-clasic)\/images\//g, "/dairy-clasic/images/")
-          .replace(/(?<!\/dairy-clasic)\/videos\//g, "/dairy-clasic/videos/");
+          .replace(/(?<!\/Dairy-classsic)\/images\//g, "/Dairy-classsic/images/")
+          .replace(/(?<!\/Dairy-classsic)\/videos\//g, "/Dairy-classsic/videos/");
         if (updated !== content) {
           fs.writeFileSync(fullPath, updated, "utf-8");
         }

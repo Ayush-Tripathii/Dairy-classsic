@@ -121,28 +121,28 @@ export default async function OurStoryPage() {
         </div>
 
         {/* Call to Action */}
-        <div className="rounded-[2.5rem] border border-line bg-surface-2 p-8 sm:p-14 text-ink text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
+        <div className="rounded-[2.5rem] bg-primary p-8 sm:p-14 text-[var(--color-on-primary)] text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8 shadow-[var(--shadow-lg)]">
           <div>
             <span className="text-accent font-display text-sm font-bold uppercase tracking-wider">
               {t("storyPage.ctaEyebrow")}
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold !text-[#FFF9F0] mt-2">
               {t("storyPage.ctaTitle")}
             </h2>
-            <p className="mt-2 text-muted max-w-lg text-sm sm:text-base">
+            <p className="mt-2 text-[#FFF9F0]/80 max-w-lg text-sm sm:text-base">
               {t("storyPage.ctaBody")}
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center sm:justify-end gap-4 shrink-0">
             <TransitionLink
               href="/collection"
-              className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-[#220C07] transition hover:bg-accent/90 shadow-md"
+              className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-[#2B0F08] transition hover:bg-accent-hover shadow-md"
             >
               {t("storyPage.ctaBrowse")}
             </TransitionLink>
             <TransitionLink
               href="/partner"
-              className="rounded-full border border-white/30 px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-surface-2 hover:text-primary"
+              className="rounded-full border border-[#FFF9F0]/35 px-8 py-3.5 font-display text-sm font-bold text-[#FFF9F0] transition hover:bg-[#FFF9F0] hover:text-primary"
             >
               {t("storyPage.ctaWholesale")}
             </TransitionLink>

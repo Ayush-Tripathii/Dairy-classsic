@@ -49,7 +49,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
     <TransitionLink
       href={href}
       aria-current={pathname.startsWith(href) ? "page" : undefined}
-      className="header-nav-link link-draw font-display text-[0.92rem] font-semibold text-primary transition-colors duration-300"
+      className="header-nav-link link-draw font-display text-[0.92rem] font-semibold text-[#F5CE82] transition-colors duration-300 hover:text-[#FFF8EE]"
     >
       {label}
     </TransitionLink>
@@ -60,7 +60,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
       ref={root}
       data-scrolled="false"
       data-menu={menuOpen}
-      className="group/header fixed inset-x-0 top-0 z-[90] h-[var(--header-h)] bg-transparent transition-[background-color,box-shadow,backdrop-filter] duration-500 ease-soft data-[scrolled=true]:bg-[#220C07]/90 data-[scrolled=true]:shadow-[0_1px_0_var(--color-line)] data-[scrolled=true]:backdrop-blur-xl data-[menu=true]:!bg-transparent data-[menu=true]:!shadow-none data-[menu=true]:!backdrop-blur-none"
+      className="section-chocolate group/header fixed inset-x-0 top-0 z-[90] h-[var(--header-h)] border-b border-line bg-[#3A160E] transition-[background-color,box-shadow,backdrop-filter] duration-500 ease-soft data-[scrolled=true]:bg-[#2B110A]/95 data-[scrolled=true]:shadow-[0_6px_24px_rgba(0,0,0,0.35)] data-[scrolled=true]:backdrop-blur-xl data-[menu=true]:!border-transparent data-[menu=true]:!bg-transparent data-[menu=true]:!shadow-none data-[menu=true]:!backdrop-blur-none"
     >
       <div className="container-x flex h-full items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr]">
         <nav aria-label={t("a11y.mainNav")} className="hidden items-center gap-8 md:flex">
@@ -96,7 +96,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
             aria-expanded={menuOpen}
             aria-controls="site-menu"
             aria-label={menuOpen ? t("a11y.closeMenu") : t("a11y.openMenu")}
-            className="header-menu-btn group flex h-11 items-center gap-3 rounded-full bg-primary pr-2 pl-4 text-[var(--color-on-primary)] transition-all duration-300 hover:shadow-[var(--shadow-md)]"
+            className="header-menu-btn group flex h-11 items-center gap-3 rounded-full bg-[#F0C46E] pr-2 pl-4 text-[#2B110A] transition-all duration-300 hover:bg-[#F5CE82] hover:shadow-[var(--shadow-md)]"
           >
             <span className="roll font-display text-sm font-semibold max-sm:hidden" aria-hidden>
               <span className="roll__inner">
@@ -104,14 +104,14 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
                 <span className="roll__clone">{menuOpen ? t("nav.close") : t("nav.menu")}</span>
               </span>
             </span>
-            <span className="relative block h-7 w-7 rounded-full bg-[var(--color-on-primary)]" aria-hidden>
+            <span className="relative block h-7 w-7 rounded-full bg-[#2B110A]" aria-hidden>
               <span
-                className={`absolute top-1/2 left-1/2 h-[1.5px] w-3.5 -translate-x-1/2 bg-primary transition-transform duration-500 ease-soft ${
+                className={`absolute top-1/2 left-1/2 h-[1.5px] w-3.5 -translate-x-1/2 bg-[#F0C46E] transition-transform duration-500 ease-soft ${
                   menuOpen ? "rotate-45" : "-translate-y-[3px]"
                 }`}
               />
               <span
-                className={`absolute top-1/2 left-1/2 h-[1.5px] w-3.5 -translate-x-1/2 bg-primary transition-transform duration-500 ease-soft ${
+                className={`absolute top-1/2 left-1/2 h-[1.5px] w-3.5 -translate-x-1/2 bg-[#F0C46E] transition-transform duration-500 ease-soft ${
                   menuOpen ? "-rotate-45" : "translate-y-[3px]"
                 }`}
               />
