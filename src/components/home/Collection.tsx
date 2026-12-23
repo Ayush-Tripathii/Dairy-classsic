@@ -43,7 +43,7 @@ export function Collection() {
   );
 
   return (
-    <section ref={root} aria-labelledby="collection-title" className="bg-white py-24 md:py-36">
+    <section ref={root} aria-labelledby="collection-title" className="bg-bg py-24 md:py-36">
       <div className="container-x">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
@@ -66,14 +66,14 @@ export function Collection() {
             <li key={c.slug} data-card className="max-sm:w-[82vw] max-sm:shrink-0 max-sm:snap-start">
               <TransitionLink
                 href={`/collection/${c.slug}`}
-                className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] p-6 transition-[transform,box-shadow] duration-500 ease-soft hover:-translate-y-1.5 hover:shadow-[var(--shadow-lg)] focus-visible:-translate-y-1.5 md:p-8"
+                className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-line/60 p-6 transition-[transform,box-shadow] duration-500 ease-soft hover:-translate-y-1.5 hover:shadow-[var(--shadow-lg)] focus-visible:-translate-y-1.5 md:p-8"
                 style={{ background: c.tint }}
               >
                 {/* Tint deepens on hover */}
                 <span aria-hidden className="absolute inset-0 bg-primary opacity-0 transition-opacity duration-500 ease-soft group-hover:opacity-[0.05]" />
                 <span className="relative flex items-start justify-between">
                   <span className="tabular font-display text-sm font-semibold text-muted">{pad2(i + 1)}</span>
-                  <span className="rounded-full bg-white/70 px-3 py-1 font-display text-xs font-semibold text-primary">
+                  <span className="rounded-full border border-line/70 bg-bg/85 px-3 py-1 font-display text-xs font-semibold text-primary">
                     {t("nav.flavours", { count: categoryCount(c.slug) })}
                   </span>
                 </span>

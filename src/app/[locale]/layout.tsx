@@ -33,8 +33,8 @@ export function generateStaticParams() {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#fff8f3",
-  colorScheme: "light",
+  themeColor: "#220c07",
+  colorScheme: "dark",
 };
 
 export async function generateMetadata(): Promise<Metadata> {

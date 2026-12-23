@@ -1,64 +1,57 @@
 /*
- * Dairy Classic design tokens — light theme only.
+ * Dairy Classic design tokens — Dark Chocolate & Golden Theme (from Logo).
  *
- * Source: dairyclassics.com Elementor CSS (post-15 kit + page CSS).
- *   #682F26  chocolate brown — headers, headings, footer type
- *   #FDE8DC  peach cream     — section backgrounds
- *   #FDEADF  cream           — alternate sections
- *   #B85D19  warm caramel    — accents / highlights / CTAs
- *   #D97706  golden toffee, hover state
- *   #8F420A  caramel-ink (6.5:1 AA)
- *   #222222 / #111111 — original body text (we use brown for warmth; both pass AA)
- * Fonts: Montserrat 600 (primary / headings), Poppins 400 (body)
- *
- * Contrast (WCAG 2.2, measured on --color-bg #FFF8F3):
- *   primary  #682F26  9.9:1   ✓ any size
- *   muted    #865950  5.6:1   ✓ body text (4.9:1 on the darkest card tint)
- *   red-ink  #C8221F  5.4:1   ✓ body text; white on it 5.7:1
- *   red      #E7312F  4.1:1   — large display type / decoration only
+ *   #220C07  deep dark chocolate  — primary page background
+ *   #2B110A  dark chocolate       — alternate sections, marquee, footer
+ *   #37160E  roasted cocoa        — elevated cards, pills, containers
+ *   #F0C46E  luminous gold        — headings, primary accents, CTAs
+ *   #DF9E38  metallic logo gold   — badges, highlights, active borders
+ *   #F5CE82  champagne gold       — hover highlights
+ *   #F7E8CF  warm ivory gold      — readable body copy
+ *   #C9A984  soft gold taupe      — muted metadata & captions
  */
 :root {
-  /* Surfaces — always light */
-  --color-bg: #fff8f3;
-  --color-white: #ffffff;
-  --color-surface: #fde8dc;
-  --color-surface-2: #fdeadf;
-  --color-line: #ecd3c6;
+  /* Surfaces — rich dark chocolate */
+  --color-bg: #220c07;
+  --color-white: #fff6e6;
+  --color-surface: #2b110a;
+  --color-surface-2: #37160e;
+  --color-line: rgb(240 196 110 / 0.22);
 
-  /* Brand */
-  --color-primary: #682f26;
-  --color-primary-deep: #4f231c;
-  --color-secondary: #fde8dc;
-  --color-accent: #b85d19;
-  --color-accent-hover: #d97706;
-  --color-accent-ink: #8f420a;
+  /* Brand — logo golden shades */
+  --color-primary: #f0c46e;
+  --color-primary-deep: #d49c3d;
+  --color-secondary: #37160e;
+  --color-accent: #df9e38;
+  --color-accent-hover: #f5ce82;
+  --color-accent-ink: #e8b85d;
 
   /* Type */
-  --color-text: #682f26;
-  --color-text-muted: #865950;
-  --color-on-primary: #fff8f3;
+  --color-text: #f7e8cf;
+  --color-text-muted: #c9a984;
+  --color-on-primary: #220c07;
 
-  /* Category tints (8–15% washes of the brand colours) */
-  --tint-cones: #fde8dc;
-  --tint-sticks: #fbe2df;
-  --tint-cups: #f3e6e2;
-  --tint-biscuit: #f9ecdf;
-  --tint-tubs: #fdefe6;
-  --tint-cassatta: #f8dfd9;
+  /* Category tints (rich chocolate-cocoa card surfaces) */
+  --tint-cones: #33140c;
+  --tint-sticks: #39170e;
+  --tint-cups: #2f120b;
+  --tint-biscuit: #36150d;
+  --tint-tubs: #3c1910;
+  --tint-cassatta: #34150d;
 
-  /* Pastel washes for the flavour wheel */
-  --mood-chocolatey: #ead2ca;
-  --mood-fruity: #f9d2d0;
-  --mood-nutty: #f3dec4;
-  --mood-coffee: #e4d0c3;
-  --mood-creamy: #fbe8da;
-  --mood-vanilla: #fbedc6;
+  /* Washes for the flavour wheel */
+  --mood-chocolatey: #3d1c13;
+  --mood-fruity: #471a1a;
+  --mood-nutty: #422414;
+  --mood-coffee: #381b12;
+  --mood-creamy: #402014;
+  --mood-vanilla: #442a14;
 
-  /* Shadows: warm, never grey */
-  --shadow-sm: 0 2px 8px -2px rgb(104 47 38 / 0.12);
-  --shadow-md: 0 14px 34px -14px rgb(104 47 38 / 0.28);
-  --shadow-lg: 0 30px 60px -24px rgb(104 47 38 / 0.35);
-  --shadow-product: 0 40px 50px -30px rgb(104 47 38 / 0.45);
+  /* Shadows: deep espresso depth */
+  --shadow-sm: 0 2px 10px -2px rgb(10 3 1 / 0.45);
+  --shadow-md: 0 14px 34px -12px rgb(10 3 1 / 0.65);
+  --shadow-lg: 0 30px 60px -20px rgb(10 3 1 / 0.75);
+  --shadow-product: 0 40px 50px -26px rgb(10 3 1 / 0.8);
 
   /* Radius */
   --radius-sm: 12px;

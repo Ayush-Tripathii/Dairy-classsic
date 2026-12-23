@@ -62,7 +62,7 @@ export function CollectionClient({ initialCategory }: Props) {
             onClick={() => setSelectedCategory("all")}
             className={`cursor-pointer rounded-full px-4 py-2 font-display text-sm font-semibold transition-all ${
               selectedCategory === "all"
-                ? "bg-primary text-white shadow-sm"
+                ? "bg-primary text-[var(--color-on-primary)] shadow-sm"
                 : "bg-surface-2 text-primary hover:bg-surface-2/80 border border-line/60"
             }`}
           >
@@ -78,7 +78,7 @@ export function CollectionClient({ initialCategory }: Props) {
                 onClick={() => setSelectedCategory(c.slug)}
                 className={`cursor-pointer rounded-full px-4 py-2 font-display text-sm font-semibold transition-all ${
                   active
-                    ? "bg-primary text-white shadow-sm"
+                    ? "bg-primary text-[var(--color-on-primary)] shadow-sm"
                     : "bg-surface-2 text-primary hover:bg-surface-2/80 border border-line/60"
                 }`}
               >
@@ -100,7 +100,7 @@ export function CollectionClient({ initialCategory }: Props) {
                 : t("collectionPage.searchPlaceholder")
             }
             aria-label={t("collectionPage.searchPlaceholder")}
-            className="w-full rounded-full border border-line bg-surface-2 px-4 py-2 pl-10 text-sm text-primary placeholder:text-muted focus:border-accent focus:bg-white focus:outline-none transition-colors"
+            className="w-full rounded-full border border-line bg-surface-2 px-4 py-2 pl-10 text-sm text-primary placeholder:text-muted focus:border-accent focus:bg-surface-2 focus:outline-none transition-colors"
           />
           <svg
             className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 size-4 text-muted"
@@ -126,7 +126,7 @@ export function CollectionClient({ initialCategory }: Props) {
           onClick={() => setSelectedMood("all")}
           className={`cursor-pointer rounded-full px-3 py-1 text-xs font-medium transition ${
             selectedMood === "all"
-              ? "bg-accent text-white"
+              ? "bg-accent text-[#220C07]"
               : "bg-surface-2 text-primary hover:bg-line/60"
           }`}
         >
@@ -139,7 +139,7 @@ export function CollectionClient({ initialCategory }: Props) {
             onClick={() => setSelectedMood(m.slug)}
             className={`cursor-pointer inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium transition ${
               selectedMood === m.slug
-                ? "bg-accent text-white"
+                ? "bg-accent text-[#220C07]"
                 : "bg-surface-2 text-primary hover:bg-line/60"
             }`}
           >
@@ -166,7 +166,7 @@ export function CollectionClient({ initialCategory }: Props) {
           <button
             type="button"
             onClick={resetFilters}
-            className="mt-4 cursor-pointer inline-block rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-primary/90"
+            className="mt-4 cursor-pointer inline-block rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-[var(--color-on-primary)] transition hover:bg-primary/90"
           >
             {t("collectionPage.reset")}
           </button>
@@ -180,7 +180,7 @@ export function CollectionClient({ initialCategory }: Props) {
                 key={item.slug}
                 href={productHref(item)}
                 aria-label={`${item.name} — ${t("collectionPage.viewProduct")}`}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line/60 bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line/60 bg-surface-2 p-5 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <div>
                   {/* Category Tag & New Badge */}

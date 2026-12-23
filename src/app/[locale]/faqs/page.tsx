@@ -55,7 +55,7 @@ export default async function FaqsPage() {
                 {group.items.map((item, iIdx) => (
                   <details
                     key={iIdx}
-                    className="group rounded-3xl border border-line/60 bg-white p-6 shadow-xs transition-all open:shadow-md"
+                    className="group rounded-3xl border border-line/60 bg-surface-2 p-6 shadow-xs transition-all open:shadow-md"
                   >
                     <summary className="flex cursor-pointer items-center justify-between font-display text-base sm:text-lg font-bold text-primary select-none group-open:text-accent">
                       <span>{item.q}</span>
@@ -76,13 +76,13 @@ export default async function FaqsPage() {
         </div>
 
         {/* Still have questions card */}
-        <div className="mt-16 rounded-3xl border border-line/60 bg-white p-8 text-center shadow-xs">
+        <div className="mt-16 rounded-3xl border border-line/60 bg-surface-2 p-8 text-center shadow-xs">
           <h3 className="font-display text-xl font-bold text-primary">{t("faqPage.stillTitle")}</h3>
           <p className="mt-2 text-sm text-muted">{t("faqPage.stillBody")}</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <TransitionLink
               href="/contact"
-              className="rounded-full bg-primary px-6 py-2.5 font-display text-xs font-bold text-white transition hover:bg-primary/90"
+              className="rounded-full bg-primary px-6 py-2.5 font-display text-xs font-bold text-[var(--color-on-primary)] transition hover:bg-primary/90"
             >
               {t("faqPage.contactUs")}
             </TransitionLink>

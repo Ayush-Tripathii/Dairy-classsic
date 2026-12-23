@@ -61,7 +61,7 @@ export default async function BlogPage() {
         </div>
 
         {/* Featured Story */}
-        <div id={featured.slug} className="mb-16 scroll-mt-28 rounded-[2.5rem] border border-line/60 bg-white p-6 sm:p-10 shadow-xs hover:shadow-xl transition-all">
+        <div id={featured.slug} className="mb-16 scroll-mt-28 rounded-[2.5rem] border border-line/60 bg-surface-2 p-6 sm:p-10 shadow-xs hover:shadow-xl transition-all">
           <div className="grid gap-8 lg:grid-cols-2 items-center">
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-surface-2">
               <Image
@@ -106,7 +106,7 @@ export default async function BlogPage() {
             <article
               key={art.slug}
               id={art.slug}
-              className="scroll-mt-28 flex flex-col justify-between rounded-3xl border border-line/60 bg-white p-6 sm:p-8 shadow-xs hover:shadow-xl transition-all hover:-translate-y-1"
+              className="scroll-mt-28 flex flex-col justify-between rounded-3xl border border-line/60 bg-surface-2 p-6 sm:p-8 shadow-xs hover:shadow-xl transition-all hover:-translate-y-1"
             >
               <div>
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-surface-2 mb-6">

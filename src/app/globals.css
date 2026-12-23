@@ -265,8 +265,8 @@ img {
 .btn {
   --btn-bg: var(--color-primary);
   --btn-fg: var(--color-on-primary);
-  --btn-fill: var(--color-accent-ink);
-  --btn-fill-fg: #fff;
+  --btn-fill: var(--color-accent-hover);
+  --btn-fill-fg: var(--color-on-primary);
   position: relative;
   isolation: isolate;
   display: inline-flex;

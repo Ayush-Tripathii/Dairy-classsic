@@ -92,7 +92,7 @@ export default async function ProductDetailPage({ params }: Props) {
               </div>
 
               {product.pack && (
-                <div className="absolute top-6 right-6 rounded-full border border-line/60 bg-white/80 backdrop-blur-xs px-3 py-1 text-xs font-bold text-primary">
+                <div className="absolute top-6 right-6 rounded-full border border-line/60 bg-surface-2/80 backdrop-blur-xs px-3 py-1 text-xs font-bold text-primary">
                   {product.pack}
                 </div>
               )}
@@ -134,7 +134,7 @@ export default async function ProductDetailPage({ params }: Props) {
               {product.moods.map((m) => (
                 <span
                   key={m}
-                  className="rounded-full border border-line bg-white/90 px-3.5 py-1 text-xs font-medium text-primary"
+                  className="rounded-full border border-line bg-surface-2/90 px-3.5 py-1 text-xs font-medium text-primary"
                 >
                   #{t(`wheel.moods.${m}`)}
                 </span>
@@ -167,7 +167,7 @@ export default async function ProductDetailPage({ params }: Props) {
 
               <TransitionLink
                 href={`/collection/${cat.slug}`}
-                className="inline-flex items-center justify-center rounded-full border border-line bg-white px-6 py-3.5 text-sm font-bold text-primary hover:bg-surface-2 active:scale-95 transition"
+                className="inline-flex items-center justify-center rounded-full border border-line bg-surface-2 px-6 py-3.5 text-sm font-bold text-primary hover:bg-surface-2 active:scale-95 transition"
               >
                 {t("productPage.backTo", { category: catName })}
               </TransitionLink>
@@ -200,7 +200,7 @@ export default async function ProductDetailPage({ params }: Props) {
                 <TransitionLink
                   key={rel.slug}
                   href={`/collection/${rel.category}/${rel.slug}`}
-                  className="group flex flex-col rounded-2xl border border-line bg-white p-4 sm:p-5 transition hover:shadow-md"
+                  className="group flex flex-col rounded-2xl border border-line bg-surface-2 p-4 sm:p-5 transition hover:shadow-md"
                 >
                   <div className="relative aspect-square w-full rounded-xl bg-surface-2 p-4 flex items-center justify-center overflow-hidden">
                     <Image

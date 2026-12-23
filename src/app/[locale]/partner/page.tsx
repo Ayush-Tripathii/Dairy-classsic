@@ -57,7 +57,7 @@ export default async function PartnerPage() {
         {/* Key Stats Bar */}
         <div className="mb-16 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {stats.map((s) => (
-            <div key={s.label} className="rounded-3xl border border-line/60 bg-white p-6 text-center shadow-xs">
+            <div key={s.label} className="rounded-3xl border border-line/60 bg-surface-2 p-6 text-center shadow-xs">
               <span className={`font-display text-3xl sm:text-4xl font-extrabold ${s.accent ? "text-accent" : "text-primary"}`}>
                 {s.value}
               </span>
@@ -78,7 +78,7 @@ export default async function PartnerPage() {
             {benefits.map((b, i) => (
               <div
                 key={i}
-                className="flex flex-col justify-between rounded-3xl border border-line/60 bg-white p-7 shadow-xs hover:shadow-xl transition-all hover:-translate-y-1"
+                className="flex flex-col justify-between rounded-3xl border border-line/60 bg-surface-2 p-7 shadow-xs hover:shadow-xl transition-all hover:-translate-y-1"
               >
                 <div>
                   <span className="text-3xl mb-4 block">{BENEFIT_ICONS[i]}</span>
@@ -91,7 +91,7 @@ export default async function PartnerPage() {
         </div>
 
         {/* Delivery Coverage */}
-        <div className="mb-20 rounded-[2.5rem] border border-line/60 bg-white p-8 sm:p-12 shadow-xs">
+        <div className="mb-20 rounded-[2.5rem] border border-line/60 bg-surface-2 p-8 sm:p-12 shadow-xs">
           <div className="max-w-2xl mb-8">
             <p className="eyebrow">{t("partnerPage.coverageEyebrow")}</p>
             <h2 className="display text-2xl sm:text-3xl font-extrabold text-primary mt-2">
@@ -118,22 +118,22 @@ export default async function PartnerPage() {
         </div>
 
         {/* Contact CTA Box */}
-        <div className="rounded-[2.5rem] bg-primary p-8 sm:p-14 text-white text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
+        <div className="rounded-[2.5rem] border border-line bg-surface-2 p-8 sm:p-14 text-ink text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
           <div>
             <span className="text-accent font-display text-sm font-bold uppercase tracking-wider">
               {t("partnerPage.ctaEyebrow")}
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold !text-white mt-2">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-primary mt-2">
               {t("partnerPage.ctaTitle")}
             </h2>
-            <p className="mt-2 text-white/80 max-w-lg text-sm sm:text-base">
+            <p className="mt-2 text-muted max-w-lg text-sm sm:text-base">
               {t("partnerPage.ctaBody")}
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center sm:justify-end gap-4 shrink-0">
             <a
               href={site.phones[0].href}
-              className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-accent/90 shadow-md"
+              className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-[#220C07] transition hover:bg-accent/90 shadow-md"
             >
               {t("common.call", { phone: site.phones[0].label })}
             </a>
@@ -141,7 +141,7 @@ export default async function PartnerPage() {
               href={site.whatsapp[0].href}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-white/30 px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-white hover:text-primary"
+              className="rounded-full border border-white/30 px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-surface-2 hover:text-primary"
             >
               {t("common.whatsappUs")}
             </a>

@@ -45,7 +45,7 @@ export default async function ContactPage() {
         {/* Contact Info Cards Grid */}
         <div className="grid gap-8 lg:grid-cols-3 mb-16">
           {/* Tashkent Office & Factory */}
-          <div className="rounded-3xl border border-line/60 bg-white p-8 shadow-xs flex flex-col justify-between">
+          <div className="rounded-3xl border border-line/60 bg-surface-2 p-8 shadow-xs flex flex-col justify-between">
             <div>
               <span className="text-3xl mb-4 block">📍</span>
               <span className="rounded-full bg-surface-2 px-3 py-1 font-display text-xs font-bold text-muted uppercase tracking-wider">
@@ -74,7 +74,7 @@ export default async function ContactPage() {
           </div>
 
           {/* Samarkand Hub */}
-          <div className="rounded-3xl border border-line/60 bg-white p-8 shadow-xs flex flex-col justify-between">
+          <div className="rounded-3xl border border-line/60 bg-surface-2 p-8 shadow-xs flex flex-col justify-between">
             <div>
               <span className="text-3xl mb-4 block">🏢</span>
               <span className="rounded-full bg-surface-2 px-3 py-1 font-display text-xs font-bold text-muted uppercase tracking-wider">
@@ -103,7 +103,7 @@ export default async function ContactPage() {
           </div>
 
           {/* Working Hours & Direct Messaging */}
-          <div className="rounded-3xl border border-line/60 bg-white p-8 shadow-xs flex flex-col justify-between">
+          <div className="rounded-3xl border border-line/60 bg-surface-2 p-8 shadow-xs flex flex-col justify-between">
             <div>
               <span className="text-3xl mb-4 block">⏰</span>
               <span className="rounded-full bg-surface-2 px-3 py-1 font-display text-xs font-bold text-muted uppercase tracking-wider">
@@ -140,27 +140,27 @@ export default async function ContactPage() {
         </div>
 
         {/* Direct Inquiries Section */}
-        <div className="rounded-[2.5rem] bg-primary p-8 sm:p-14 text-white text-center sm:text-left">
+        <div className="rounded-[2.5rem] border border-line bg-surface-2 p-8 sm:p-14 text-ink text-center sm:text-left">
           <div className="max-w-2xl mx-auto sm:mx-0">
             <span className="text-accent font-display text-xs font-bold uppercase tracking-wider">
               {t("contactPage.bizEyebrow")}
             </span>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold !text-white mt-2">
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-primary mt-2">
               {t("contactPage.bizTitle")}
             </h2>
-            <p className="mt-3 text-white/80 text-sm sm:text-base leading-relaxed">
+            <p className="mt-3 text-muted text-sm sm:text-base leading-relaxed">
               {t("contactPage.bizBody")}
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center sm:justify-start gap-4">
               <a
                 href={site.phones[0].href}
-                className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-accent/90"
+                className="rounded-full bg-accent px-8 py-3.5 font-display text-sm font-bold text-[#220C07] transition hover:bg-accent/90"
               >
                 {t("common.call", { phone: site.phones[0].label })}
               </a>
               <TransitionLink
                 href="/partner"
-                className="rounded-full border border-white/30 px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-white hover:text-primary"
+                className="rounded-full border border-white/30 px-8 py-3.5 font-display text-sm font-bold text-white transition hover:bg-surface-2 hover:text-primary"
               >
                 {t("contactPage.portal")}
               </TransitionLink>

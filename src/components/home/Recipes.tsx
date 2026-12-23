@@ -39,7 +39,7 @@ export function Recipes() {
                   <TransitionLink href={`/recipes/${r.slug}`} draggable={false} className="block h-full">
                     {/* Plate: product on a pastel plate, London Dairy style */}
                     <div className="relative aspect-[16/9] overflow-hidden rounded-[var(--radius-lg)]" style={{ background: r.tint }}>
-                      <div className="absolute top-1/2 left-1/2 aspect-square h-[84%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/80 shadow-[inset_0_-14px_30px_rgb(104_47_38/0.08),var(--shadow-md)]" />
+                      <div className="absolute top-1/2 left-1/2 aspect-square h-[84%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-line/40 bg-surface-2/85 shadow-[inset_0_-14px_30px_rgb(10_3_1/0.25),var(--shadow-md)]" />
                       <div className="absolute inset-[16%] transition-transform duration-700 ease-soft group-hover:scale-[1.06]">
                         <Image src={p.image!} alt="" fill sizes="(min-width: 768px) 30vw, 70vw" className="object-contain drop-shadow-[0_22px_22px_rgb(104_47_38/0.25)]" draggable={false} />
                       </div>

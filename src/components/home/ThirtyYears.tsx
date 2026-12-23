@@ -72,7 +72,7 @@ export function ThirtyYears() {
   );
 
   return (
-    <section ref={root} aria-labelledby="thirty-title" className="relative bg-surface-2 py-20 md:py-28 overflow-hidden">
+    <section ref={root} aria-labelledby="thirty-title" className="relative bg-surface py-20 md:py-28 overflow-hidden">
       <div className="container-x grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         {/* 1st Part: Hero Video */}
         <div className="relative overflow-hidden rounded-[var(--radius-lg)] border border-line/60 bg-black/5 shadow-[var(--shadow-lg)] aspect-[4/3] md:aspect-[16/11] lg:aspect-[4/3.5]">
@@ -94,7 +94,7 @@ export function ThirtyYears() {
             type="button"
             onClick={toggleVideo}
             aria-label={isVideoPaused ? "Play video" : "Pause video"}
-            className="absolute bottom-4 right-4 z-10 grid size-10 place-items-center rounded-full bg-white/90 text-primary shadow-md backdrop-blur-sm transition-transform duration-300 hover:scale-105 active:scale-95"
+            className="absolute bottom-4 right-4 z-10 grid size-10 place-items-center rounded-full border border-line bg-surface-2/90 text-primary shadow-md backdrop-blur-sm transition-transform duration-300 hover:scale-105 active:scale-95"
           >
             {isVideoPaused ? (
               <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden fill="currentColor">
@@ -127,7 +127,7 @@ export function ThirtyYears() {
             <div
               data-stamp
               aria-hidden
-              className="grid aspect-square w-[clamp(3.8rem,5.5vw,5rem)] place-items-center rounded-full bg-accent-ink text-center text-white shadow-[var(--shadow-lg)] shrink-0"
+              className="grid aspect-square w-[clamp(3.8rem,5.5vw,5rem)] place-items-center rounded-full bg-accent text-center text-[#220C07] shadow-[var(--shadow-lg)] shrink-0"
               style={{ visibility: "hidden" }}
             >
               <span className="font-display leading-none font-extrabold">
@@ -147,7 +147,7 @@ export function ThirtyYears() {
               <p data-reveal className="max-w-xl text-base text-muted leading-relaxed">{t("body")}</p>
               <ul data-reveal className="flex flex-wrap gap-2.5 pt-1 max-lg:justify-center">
                 {pillars.map((p) => (
-                  <li key={p} className="rounded-full bg-white/80 border border-line/60 px-3.5 py-1.5 font-display text-xs md:text-sm font-semibold text-primary shadow-xs">
+                  <li key={p} className="rounded-full bg-surface-2 border border-line/70 px-3.5 py-1.5 font-display text-xs md:text-sm font-semibold text-primary shadow-xs">
                     {p}
                   </li>
                 ))}

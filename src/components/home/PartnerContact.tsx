@@ -19,7 +19,7 @@ export function PartnerContact() {
   const ctaLines = t.raw("ctaLines") as string[];
 
   return (
-    <section ref={root} aria-labelledby="partner-title" className="bg-white">
+    <section ref={root} aria-labelledby="partner-title" className="bg-surface">
       <div className="container-x grid grid-cols-[minmax(0,1fr)] items-center gap-16 py-24 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:py-36">
         {/* Pitch */}
         <div>

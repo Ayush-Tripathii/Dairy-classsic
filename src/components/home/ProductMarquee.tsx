@@ -134,7 +134,7 @@ export function ProductMarquee() {
     <section
       ref={root}
       aria-label={t("marquee.label")}
-      className="relative z-30 flex flex-col gap-4 border-y border-line bg-white py-7 md:gap-5 md:py-10"
+      className="relative z-30 flex flex-col gap-4 border-y border-line bg-surface py-7 md:gap-5 md:py-10"
     >
       <Row items={rowA} onHoverStart={handleHoverStart} onHoverEnd={handleHoverEnd} />
       <Row items={rowB} reverse onHoverStart={handleHoverStart} onHoverEnd={handleHoverEnd} />
@@ -144,7 +144,7 @@ export function ProductMarquee() {
         <div
           key={hovered.product.slug}
           aria-hidden
-          className="marquee-pop pointer-events-none absolute z-50 size-40 sm:size-48 md:size-56 rounded-full border-2 border-white bg-surface shadow-[0_24px_48px_-12px_rgba(59,24,18,0.3)] ring-1 ring-line"
+          className="marquee-pop pointer-events-none absolute z-50 size-40 sm:size-48 md:size-56 rounded-full border-2 border-accent/60 bg-surface-2 shadow-[0_24px_48px_-12px_rgba(10,3,1,0.75)] ring-1 ring-line"
           style={{
             left: hovered.x,
             top: hovered.y,
